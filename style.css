@@ -1,0 +1,116 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: whitesmoke;
+}
+
+.container{
+    width: 900px;
+    background-color: white;
+    display: flex;
+    height: 500px;
+}
+
+.left-section{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: red;
+    color: white;
+}
+
+.left-section h1 {
+    font-size: 55px;
+}
+
+.right-section{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: silver;
+}
+
+.left-section button {
+    color: white;
+    border: 1px solid white;
+    border-radius: 20px;
+    padding: 10px;
+    background-color: red;
+    width: 200px;
+}
+
+.left-section p {
+    margin: 10px;
+    font-size: 16px;
+    text-align: center;
+    width: 350px;
+}
+
+.right-section form {
+    width: 80%;
+    text-align: center;
+}
+
+.right-section form input { 
+    display: block;
+    width: 90%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 5px;
+    border: none;
+}
+
+.social-icons {
+    display: flex;
+    gap: 30px;
+}
+
+.social-icons i {
+    font-size: 16px;
+    color: black;
+}
+
+.social-icons a {
+    border: 1px solid lightgrey;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    text-decoration: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.right-section h1 {
+    margin-bottom: 15px;
+    letter-spacing: 5px;
+}
+
+.right-section p {
+    margin-top: 15px;
+    color: lightgray;
+    font-size: 18px;
+}
+
+.right-section form button {
+    background-color: red;
+    color: white;
+    border-radius: 20px;
+    padding: 10px;
+    width: 200px;
+}
